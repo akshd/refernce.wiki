@@ -13,3 +13,5 @@ open port 8080
 
 uninstall Jenkins
 sudo apt-get remove jenkins
+
+
